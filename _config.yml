@@ -1,15 +1,23 @@
 theme: minima
-title: Avril 的個人網站
+title: Avril 的實習紀錄
 author: Avril
 description: >-
-  歡迎來到我的小天地！這裡記錄我的生活、學習與想分享的大小事。
+  記錄我實習期間每週的工作內容、學到的東西與心得反思。
 lang: zh-TW
 github_username: Avril067
 
-# minima 主題設定
 minima:
   social_links:
     github: Avril067
 
 header_pages:
+  - internship.md
+  - learnings.md
   - about.md
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
