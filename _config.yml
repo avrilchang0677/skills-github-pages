@@ -1,0 +1,15 @@
+theme: minima
+title: Avril 的個人網站
+author: Avril
+description: >-
+  歡迎來到我的小天地！這裡記錄我的生活、學習與想分享的大小事。
+lang: zh-TW
+github_username: Avril067
+
+# minima 主題設定
+minima:
+  social_links:
+    github: Avril067
+
+header_pages:
+  - about.md

@@ -1,3 +1,13 @@
 ---
-title: Welcome to my blog!
+layout: home
+list_title: 最新文章
 ---
+
+## 👋 嗨，我是 Avril！
+
+歡迎來到我的個人網站。這裡是我分享生活、學習心得和各種有趣想法的地方。
+
+- 🌱 目前正在學習：GitHub Pages 與網站製作
+- 💡 興趣：（在這裡填上你的興趣）
+- 📫 聯絡我：請參考[關於我](./about/)頁面
+
